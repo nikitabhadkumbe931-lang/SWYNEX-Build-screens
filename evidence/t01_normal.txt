@@ -1,0 +1,12 @@
+T01 normal input: input/practice-data.csv (24 records)
+OK   cards on list: expected=24 observed=24
+OK   count text: expected='Showing 24 of 24 bookings' observed='Showing 24 of 24 bookings'
+OK   chip labels: expected=['All (24)', 'Open (3)', 'Pending (10)', 'Closed (11)'] observed=['All (24)', 'Open (3)', 'Pending (10)', 'Closed (11)']
+OK   open filter cards: expected=3 observed=3
+OK   detail id: expected='BOOKING-0006' observed='BOOKING-0006'
+OK   detail text has fields: expected=True observed=True
+OK   confirm title: expected='Cancel BOOKING-0006?' observed='Cancel BOOKING-0006?'
+OK   done title: expected='Booking cancelled' observed='Booking cancelled'
+OK   done text: expected='BOOKING-0006 is now cancelled.' observed='BOOKING-0006 is now cancelled.'
+OK   cancelled chip appears: expected=True observed=True
+RESULT: PASS

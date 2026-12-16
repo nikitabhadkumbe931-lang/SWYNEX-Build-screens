@@ -1,0 +1,6 @@
+T03 constraint violation
+OK   closed booking: cancel button count: expected=0 observed=0
+OK   closed booking: no-actions note: expected='No actions available for this booking.' observed='No actions available for this booking.'
+OK   invalid status flagged on list: expected='⚠ invalid status "reopened"' observed='⚠ invalid status "reopened"'
+OK   invalid status: action buttons: expected=0 observed=0
+RESULT: PASS

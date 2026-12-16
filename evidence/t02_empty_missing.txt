@@ -1,0 +1,8 @@
+T02 empty and missing input
+OK   empty list message: expected='No bookings to show.\nThe input has no records.' observed='No bookings to show.\nThe input has no records.'
+OK   cards on empty input: expected=0 observed=0
+OK   missing marker shown (not filled): expected=1 observed=1
+OK   issue text: expected='⚠ missing technician' observed='⚠ missing technician'
+OK   confirm blocked message: expected='Cannot confirm: technician is missing' observed='Cannot confirm: technician is missing'
+OK   stays on detail screen: expected=1 observed=1
+RESULT: PASS
